@@ -163,7 +163,7 @@ To transform raw sales data into meaningful business insights using Microsoft Ex
 
 **Built with Microsoft Excel | Data Analytics | Business Intelligence**
 
-👤 *Your Name* · BCA First Year
+👤 *KEVANSHI TANK* · BCA First Year *** AI_ML&DATA_SCIENCE STUDENT ***
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Turning+Data+into+Decisions+%F0%9F%93%8A;If+you+liked+it%2C+give+it+a+%E2%AD%90" alt="Typing SVG" />
 
